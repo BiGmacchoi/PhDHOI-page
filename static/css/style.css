@@ -33,6 +33,7 @@ a:hover { text-decoration: underline; }
 .wrap.wide { width: min(1440px, 100% - 32px); }
 h1, h2, h3 { letter-spacing: -.015em; line-height: 1.2; text-wrap: balance; }
 h2 { font-size: 1.85rem; font-weight: 800; margin: 0; text-align: center; }
+#problem h2 { font-size: 1.4rem; font-weight: 700; }
 p { margin: 0; }
 
 /* ── Hero ── */
@@ -88,7 +89,7 @@ p { margin: 0; }
 .box { padding-block: 56px 8px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; }
 .section-sub { text-align: center; color: var(--ink-2); margin-top: -12px; max-width: 760px; margin-inline: auto; }
 /* alternating full-width bands: white (default) / light grey */
-.band.alt { background: #f4f6f9; border-block: 1px solid var(--line); margin-top: 56px; padding-bottom: 56px; }
+.band.alt { background: #f4f6f9; margin-top: 56px; padding-bottom: 56px; }
 .prose { max-width: 74ch; margin: 0 auto; text-align: justify; hyphens: auto; color: var(--ink-2); }
 .prose + .prose { margin-top: -8px; }
 .prose.wide { max-width: 880px; }
