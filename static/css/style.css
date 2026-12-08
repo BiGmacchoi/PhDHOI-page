@@ -73,10 +73,15 @@ p { margin: 0; }
 .btn[data-todo]::after { content: "soon"; font-size: .66rem; text-transform: uppercase; letter-spacing: .08em; opacity: .9; }
 
 /* ── Opening video ── */
-.opening { padding-top: 8px; }
+.opening { padding-top: 8px; position: relative; isolation: isolate; }
+.opening::before {   /* soft brand-coloured glow behind the video */
+  content: ""; position: absolute; inset: 8px 3% 0; z-index: -1; border-radius: 28px;
+  background: linear-gradient(100deg, var(--accent) 10%, var(--accent-2) 90%);
+  filter: blur(46px); opacity: .32; transform: translateY(22px);
+}
 .opening video {
-  display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; background: var(--stage);
-  box-shadow: 0 2px 6px rgba(17,24,39,.08), 0 24px 60px -12px rgba(17,24,39,.28);
+  position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; background: var(--stage);
+  box-shadow: 0 0 0 1px rgba(17,24,39,.06), 0 4px 10px rgba(17,24,39,.10), 0 30px 70px -18px rgba(17,24,39,.38);
 }
 
 /* ── Sections ── */
