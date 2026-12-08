@@ -1,0 +1,17 @@
+# build tools (need local data paths) and caches
+tools/
+__pycache__/
+*.pyc
+.DS_Store
+
+# paper figures not used on the page
+static/images/contact.jpg
+static/images/dexycb_comparison.jpg
+static/images/generalization.jpg
+static/images/interaction_dynamics.jpg
+static/images/pipeline.jpg
+static/images/recon_mesh.jpg
+static/images/self_captured.jpg
+static/images/teaser.jpg
+static/images/teaser_web.jpg
+static/images/favicon-512.png

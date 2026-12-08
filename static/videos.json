@@ -1,0 +1,187 @@
+{
+ "types": [
+  "gt",
+  "before",
+  "after",
+  "after_sim"
+ ],
+ "datasets": [
+  {
+   "id": "dexycb",
+   "name": "DexYCB",
+   "width": 1920,
+   "height": 740,
+   "total": 282,
+   "sequences": [
+    {
+     "id": "20200820_135323_coffeecan",
+     "label": "coffeecan  \u00b7  135323",
+     "group": "Subject 3"
+    },
+    {
+     "id": "20200820_135841_sugarbox",
+     "label": "sugarbox  \u00b7  135841",
+     "group": "Subject 3"
+    },
+    {
+     "id": "20200820_140350_soup",
+     "label": "soup  \u00b7  140350",
+     "group": "Subject 3"
+    },
+    {
+     "id": "20200820_140532_mustard",
+     "label": "mustard  \u00b7  140532",
+     "group": "Subject 3"
+    },
+    {
+     "id": "20200820_135545_crackerbox",
+     "label": "crackerbox  \u00b7  135545",
+     "group": "Subject 3"
+    },
+    {
+     "id": "20200709_151632_drill",
+     "label": "drill  \u00b7  151632",
+     "group": "Subject 1"
+    },
+    {
+     "id": "20200709_152541_marker",
+     "label": "marker  \u00b7  152541",
+     "group": "Subject 1"
+    },
+    {
+     "id": "20200709_152843_gripper",
+     "label": "gripper  \u00b7  152843",
+     "group": "Subject 1"
+    },
+    {
+     "id": "20200813_152802_banana",
+     "label": "banana  \u00b7  152802",
+     "group": "Subject 2"
+    },
+    {
+     "id": "20200813_152926_pitcher",
+     "label": "pitcher  \u00b7  152926",
+     "group": "Subject 2"
+    }
+   ]
+  },
+  {
+   "id": "grab",
+   "name": "GRAB",
+   "width": 1600,
+   "height": 1200,
+   "total": 50,
+   "sequences": [
+    {
+     "id": "airplane_pass_1_airplane",
+     "label": "airplane  \u00b7  pass 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "apple_eat_1_apple",
+     "label": "apple  \u00b7  eat 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "bowl_drink_2_bowl",
+     "label": "bowl  \u00b7  drink 2",
+     "group": "Subject s1"
+    },
+    {
+     "id": "duck_inspect_1_duck",
+     "label": "duck  \u00b7  inspect 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "hammer_use_1_hammer",
+     "label": "hammer  \u00b7  use 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "mouse_use_1_mouse",
+     "label": "mouse  \u00b7  use 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "mug_drink_3_mug",
+     "label": "mug  \u00b7  drink 3",
+     "group": "Subject s1"
+    },
+    {
+     "id": "phone_call_1_phone",
+     "label": "phone  \u00b7  call 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "spherelarge_pass_1_spherelarge",
+     "label": "spherelarge  \u00b7  pass 1",
+     "group": "Subject s1"
+    },
+    {
+     "id": "wineglass_drink_2_wineglass",
+     "label": "wineglass  \u00b7  drink 2",
+     "group": "Subject s1"
+    }
+   ]
+  },
+  {
+   "id": "oakink2",
+   "name": "OakInk2",
+   "width": 1920,
+   "height": 362,
+   "total": 51,
+   "sequences": [
+    {
+     "id": "scene_01__A001-seq__235ac519d522ceb4c947__2023-04-27-20-30-50_seg_0_O02-0015-00020",
+     "label": "O02@0015@00020  \u00b7  seq 235ac5 / seg 0",
+     "group": "Subject A001"
+    },
+    {
+     "id": "scene_01__A001-seq__ad92412aedb8d5b1086e__2023-04-27-20-34-16_seg_0_O02-0020-00001",
+     "label": "O02@0020@00001  \u00b7  seq ad9241 / seg 0",
+     "group": "Subject A001"
+    },
+    {
+     "id": "scene_01__A001-seq__ad92412aedb8d5b1086e__2023-04-27-20-34-16_seg_1_S10021",
+     "label": "S10021  \u00b7  seq ad9241 / seg 1",
+     "group": "Subject A001"
+    },
+    {
+     "id": "scene_01__A003-seq__7c8015df8645965d920d__2023-04-21-21-05-08_seg_2_O02-0017-00002",
+     "label": "O02@0017@00002  \u00b7  seq 7c8015 / seg 2",
+     "group": "Subject A003"
+    },
+    {
+     "id": "scene_01__A003-seq__7c8015df8645965d920d__2023-04-21-21-05-08_seg_3_O02-0026-00001",
+     "label": "O02@0026@00001  \u00b7  seq 7c8015 / seg 3",
+     "group": "Subject A003"
+    },
+    {
+     "id": "scene_01__A003-seq__83207950cb49bb1c3aca__2023-04-16-10-57-12_seg_0_O02-0015-00011",
+     "label": "O02@0015@00011  \u00b7  seq 832079 / seg 0",
+     "group": "Subject A003"
+    },
+    {
+     "id": "scene_03__A007-seq__8adcc1379950452e8b43__2023-04-20-16-34-32_seg_1_O02-0202-00002",
+     "label": "O02@0202@00002  \u00b7  seq 8adcc1 / seg 1",
+     "group": "Subject A007"
+    },
+    {
+     "id": "scene_04__A008-seq__f93352845016c27d0fdc__2023-05-09-19-52-25_seg_0_O02-0003-00005",
+     "label": "O02@0003@00005  \u00b7  seq f93352 / seg 0",
+     "group": "Subject A008"
+    },
+    {
+     "id": "scene_01__A003-seq__87b7e399b0795bc70a00__2023-04-15-09-33-40",
+     "label": "A003  \u00b7  seq 87b7e3",
+     "group": "Bimanual"
+    },
+    {
+     "id": "scene_01__A008-seq__5f8e29bcb18e1b3fe01f__2023-04-23-11-41-18",
+     "label": "A008  \u00b7  seq 5f8e29",
+     "group": "Bimanual"
+    }
+   ]
+  }
+ ]
+}
