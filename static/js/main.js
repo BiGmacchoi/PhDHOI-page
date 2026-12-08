@@ -606,3 +606,19 @@
       $("seq-counter").textContent = "videos.json missing";
     });
 })();
+
+// ── Beyond curated datasets: play each row's three clips in lockstep while it is on screen ──
+document.querySelectorAll("[data-sync]").forEach((row) => {
+  const all = [...row.querySelectorAll("video")];
+  const vids = all.filter((v) => !v.hasAttribute("data-free"));   // the mesh turntable loops on its own
+  const lead = vids[0];
+  const resync = () => vids.slice(1).forEach((v) => {
+    if (Math.abs(v.currentTime - lead.currentTime) > 0.08) v.currentTime = lead.currentTime;
+  });
+  lead.addEventListener("seeked", resync);
+  lead.addEventListener("timeupdate", () => { if (lead.currentTime < 0.1) resync(); });
+  new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { all.forEach((v) => v.play().catch(() => {})); resync(); }
+    else all.forEach((v) => v.pause());
+  }), { threshold: 0.25 }).observe(row);
+});

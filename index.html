@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/style.css?v=19">
+  <link rel="stylesheet" href="static/css/style.css?v=23">
 </head>
 <body>
 
@@ -120,29 +120,26 @@
       <span class="pill">Hand control only</span>
       <span class="where">MANO PCA · sparse keyframes</span>
       <p>The control is the top-10 MANO PCA coefficients and the wrist rotation at sparse keyframes, joined
-        by cubic splines and searched with CMA-ES over a sliding window. The wrist position comes straight
-        from the vision estimate.</p>
+        by cubic splines and searched with CMA-ES over a sliding window.</p>
     </article>
     <article class="card">
       <span class="pill">Object driven by contact</span>
       <span class="where">unactuated free body</span>
-      <p>The object is never posed by hand. It is simulated as a free body, so its motion comes entirely
-        from the forces the hand applies. Dynamic consistency is built in, not added as a penalty.</p>
+      <p>The object's pose is never set directly. It is simulated as a free body, so its motion comes
+        entirely from the forces the hand applies, and is dynamically consistent by construction.</p>
     </article>
     <article class="card">
       <span class="pill">Faithful to the demonstration</span>
       <span class="where">sequence-level objective</span>
       <p>The objective pulls the simulated object toward the video's pose and velocity, and keeps the hand's
-        joints and fingertip contacts close to the original capture, so the refined motion stays the
-        human's motion.</p>
+        joints and fingertip contacts close to the original capture. Each kinematic recording thus gets a
+        dynamically consistent counterpart, forming kinematic–dynamic data pairs.</p>
     </article>
     <article class="card">
       <span class="pill">Contact pseudo-labels</span>
       <span class="where">positions · simulated wrenches</span>
       <p>Since a physics engine resolves every contact, the refined sequence comes with contact locations on
-        both the hand and the object and a simulated wrench at each one, without any force/torque sensor.
-        These are pseudo-labels tied to the simulation setting: a 2× change in object mass or friction shifts
-        the mean contact force by at most 21%.</p>
+        both the hand and the object and a simulated wrench at each one, without any force/torque sensor.</p>
     </article>
   </div>
 </section>
@@ -300,6 +297,55 @@
       <p class="cap">Sequences are much longer than DexYCB (about 70 frames): 271 frames on average at 30 fps.</p>
     </div>
   </div>
+
+  <div class="beyond">
+    <h3>Beyond curated datasets</h3>
+    <p class="section-sub">The input does not have to be a curated annotation: PhDHOI also refines off-the-shelf estimates.</p>
+
+  <div class="beyond-row">
+    <div class="beyond-head pane-head"><span class="pane-title">HO-Cap <em>(estimated input)</em></span><span class="pane-sub">Estimated hand &amp; object poses instead of the annotation</span></div>
+    <div class="beyond-vids" data-sync>
+      <figure class="mesh note">
+        <div class="mesh-note">Known object mesh<small>YCB model</small></div>
+        <figcaption>Object mesh</figcaption>
+      </figure>
+      <figure>
+        <video src="static/videos/custom/hocap_gt.mp4?v=2" muted loop playsinline preload="metadata"></video>
+        <figcaption>Input video</figcaption>
+      </figure>
+      <figure>
+        <video src="static/videos/custom/hocap_est.mp4?v=2" muted loop playsinline preload="metadata"></video>
+        <figcaption>Estimated hand &amp; object</figcaption>
+      </figure>
+      <figure>
+        <video src="static/videos/custom/hocap_sim.mp4?v=2" muted loop playsinline preload="metadata"></video>
+        <figcaption>Ours, in simulation</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="beyond-row">
+    <div class="beyond-head pane-head"><span class="pane-title">In the wild <em>(template-free)</em></span><span class="pane-sub">Our own capture, with no object template: the object mesh is generated from the video</span></div>
+    <div class="beyond-vids" data-sync>
+      <figure class="mesh">
+        <video src="static/videos/custom/wild_mesh.mp4?v=6" muted loop playsinline preload="metadata" data-free></video>
+        <figcaption>Generated object mesh</figcaption>
+      </figure>
+      <figure>
+        <video src="static/videos/custom/wild_gt.mp4?v=2" muted loop playsinline preload="metadata"></video>
+        <figcaption>Input video</figcaption>
+      </figure>
+      <figure>
+        <video src="static/videos/custom/wild_est.mp4?v=2" muted loop playsinline preload="metadata"></video>
+        <figcaption>Estimated hand &amp; object</figcaption>
+      </figure>
+      <figure>
+        <video src="static/videos/custom/wild_sim.mp4?v=2" muted loop playsinline preload="metadata"></video>
+        <figcaption>Ours, in simulation</figcaption>
+      </figure>
+    </div>
+  </div>
+  </div>
 </section>
 </div>
 
@@ -326,6 +372,6 @@
   </div>
 </footer>
 
-<script src="static/js/main.js?v=14"></script>
+<script src="static/js/main.js?v=16"></script>
 </body>
 </html>

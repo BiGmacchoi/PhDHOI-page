@@ -340,3 +340,18 @@ td.u { text-decoration: underline; text-underline-offset: 3px; }
 }
 .speed-val { font: 600 .78rem var(--mono); color: var(--ink-2, #444); min-width: 3.2em; }
 .peel-hint { display: none !important; }   /* replaced by the knob drawn on the fold */
+
+/* ── Beyond curated datasets ── */
+.beyond { margin-top: 44px; display: grid; gap: 22px; }
+.beyond h3 { font-size: 1.4rem; font-weight: 700; margin: 0; text-align: center; }
+.beyond .section-sub { margin-top: -10px; }
+.beyond-row { display: grid; gap: 0; }
+.beyond-vids { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.beyond-vids .mesh video { background: #fbfdfa; }
+.mesh-note { aspect-ratio: 4 / 3; border-radius: 10px; border: 1px dashed var(--line); display: grid; place-content: center; text-align: center;
+  font-weight: 600; color: var(--ink-2); font-size: .95rem; background: #fff; }
+.mesh-note small { display: block; font-weight: 400; color: var(--ink-3); font-size: .8rem; margin-top: 2px; }
+.beyond-vids figure { margin: 0; }
+.beyond-vids video { display: block; width: 100%; aspect-ratio: 4 / 3; border-radius: 10px; background: var(--stage); box-shadow: var(--shadow); }
+.beyond-vids figcaption { font-size: .88rem; color: var(--ink-2); text-align: center; margin-top: 8px; }
+@media (max-width: 760px) { .beyond-vids { grid-template-columns: repeat(2, 1fr); } }
