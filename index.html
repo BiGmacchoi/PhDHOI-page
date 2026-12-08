@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/style.css?v=14">
+  <link rel="stylesheet" href="static/css/style.css?v=17">
 </head>
 <body>
 
@@ -54,12 +54,12 @@
 
 <!-- ============================== OPENING VIDEO ============================== -->
 <section class="wrap opening">
-  <video src="static/videos/opening_1440.mp4?v=2" autoplay muted loop playsinline preload="auto"
+  <video src="static/videos/opening_1440.mp4?v=5" autoplay muted loop playsinline preload="auto"
          aria-label="PhDHOI overview: from kinematic annotation to physically plausible motion with contact, at dataset scale"></video>
 </section>
 
 <!-- ============================== TL;DR + ABSTRACT ============================== -->
-<section class="wrap box" id="abstract">
+<section class="wrap box" id="tldr">
   <p class="tldr"><b>TL;DR</b> We replay vision-captured hand–object data in a <em>physics simulator</em> and
     optimize <em>only the hand</em>, so the object moves by contact alone. The output is <em>physically executable
     motion</em> with <em>contact pseudo-labels</em>.</p>
@@ -83,6 +83,10 @@
     </div>
   </div>
 
+</section>
+
+<div class="band alt">
+<section class="wrap box" id="abstract">
   <h2>Abstract</h2>
     <p class="prose wide">Dexterous hand manipulation increasingly relies on large-scale motion datasets with precise hand–object trajectory data. However, existing resources such as DexYCB and HO3D optimize for visual alignment, so replaying them in a physics simulator produces penetration, missed contact, and unstable grasps. They also provide no record of the interaction dynamics.</p>
     <p class="prose wide">We propose a physics-in-the-loop refinement framework that converts these visually aligned trajectories into physically executable ones. We optimize only the hand's control trajectory inside a physics simulator, while the object is simulated as a free body whose motion emerges entirely from hand-induced contact, so dynamic consistency becomes inherent rather than imposed. The refined motion maximizes physical success while minimizing deviation from the original human demonstration. Because a physics engine resolves the interaction, our framework also yields explicit contact positions and simulated 6-DoF wrenches that vision datasets typically do not provide, without any force/torque sensors.</p>
@@ -101,6 +105,7 @@
       interactions with valid, stable contact (<span class="k k-blue">blue</span>).</figcaption>
   </figure>
 </section>
+</div>
 
 <!-- ============================== METHOD ============================== -->
 <section class="wrap box" id="method">
@@ -143,6 +148,7 @@
 </section>
 
 <!-- ============================== RESULTS ============================== -->
+<div class="band alt">
 <section class="wrap wide box results" id="results">
   <h2>Results</h2>
   <p class="section-sub">Left: the dataset's GT and its kinematic replay. Right: our optimized result.<br>
@@ -295,6 +301,7 @@
     </div>
   </div>
 </section>
+</div>
 
 <!-- ============================== BIBTEX ============================== -->
 <section class="wrap box" id="bibtex">
