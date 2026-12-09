@@ -271,6 +271,8 @@ td.u { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── BibTeX ── */
 .bib { position: relative; }
+.bib-note { font-size: .86rem; color: var(--ink-3); text-align: center; margin-top: -6px; }
+.bib-note em { font-style: italic; }
 .bib pre {
   margin: 0; overflow-x: auto; font: .86rem/1.6 var(--mono); color: var(--ink);
   background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px;
