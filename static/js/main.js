@@ -1,7 +1,7 @@
 /* PhDHOI project page — dataset/sequence picker + two side-by-side peel comparisons. */
 (() => {
   "use strict";
-  const ASSET_V = 5; // bump when clips or contact files are re-rendered (busts browser cache)
+  const ASSET_V = 6; // bump when clips or contact files are re-rendered (busts browser cache)
 
   // Which render goes on top (shown first) and underneath (revealed by peeling) in each pane.
   const PANES = {
@@ -587,7 +587,7 @@
   // Debug: ?ds=1&seq=3&peel=0.4,0.3 opens a dataset with both corners parked (for screenshots).
   const qs = new URLSearchParams(location.search);
 
-  fetch("static/videos.json")
+  fetch("static/videos.json?v=" + ASSET_V)
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((manifest) => {
       state.manifest = manifest;

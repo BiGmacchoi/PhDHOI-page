@@ -24,8 +24,8 @@
      "group": "Subject 3"
     },
     {
-     "id": "20200820_140350_soup",
-     "label": "soup  \u00b7  140350",
+     "id": "20200820_140320_soup",
+     "label": "soup  \u00b7  140320",
      "group": "Subject 3"
     },
     {
@@ -44,11 +44,6 @@
      "group": "Subject 1"
     },
     {
-     "id": "20200709_152541_marker",
-     "label": "marker  \u00b7  152541",
-     "group": "Subject 1"
-    },
-    {
      "id": "20200709_152843_gripper",
      "label": "gripper  \u00b7  152843",
      "group": "Subject 1"
@@ -61,6 +56,11 @@
     {
      "id": "20200813_152926_pitcher",
      "label": "pitcher  \u00b7  152926",
+     "group": "Subject 2"
+    },
+    {
+     "id": "20200813_154917_scissors",
+     "label": "scissors  \u00b7  154917",
      "group": "Subject 2"
     }
    ]
